@@ -1,1 +1,1 @@
-This app is about Online Bidding System 
+This app is about Online Bidding System. Where you can upload items and showcase for the bids anywhere in the world 
